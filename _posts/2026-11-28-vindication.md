@@ -22,7 +22,7 @@ What Joe wasn't aware of, was that what Mrs Denno to him was probably what he wa
 
 That notoriety was hard-earned. The reason that Joe was forced to leave his previous university was because he failed too many master and doctoral students on that course, and was adamant in his approach. I thought it was really brave of him not to yield to the pressure of GPA inflation, and I was ready to work hard and become the top students in his class.
 
-Yet I under-estimated the again and transformation it may take to thrive in his class. And despite my absolute best efforts (and many, many sleepless nights), I got C in the end. To make myself feel better, I wasn't the worst -- he failed two of my doctoral peers, which was unprecedented in my school.
+Yet I under-estimated the pain and transformation it may take to thrive in his class. And despite my absolute best efforts (and many, many sleepless nights), I got C in the end. To make myself feel better, I wasn't the worst -- he failed two of my doctoral peers, which was unprecedented in my school.
 
 Yet it was still heartbreaking, and I was crashed. The fact that I initially got a few As in the beginning of the course and that my mode grade was A+ only made I feel worse. I wanted his validation so badly, and I didn't get any of it after going well above and beyond my usual efforts.
 
