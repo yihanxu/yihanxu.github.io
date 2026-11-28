@@ -24,7 +24,7 @@ That notoriety was hard-earned. The reason that Joe was forced to leave his prev
 
 Yet I under-estimated the pain and transformation it may take to thrive in his class. And despite my absolute best efforts (and many, many sleepless nights), I got C in the end. To make myself feel better, I wasn't the worst -- he failed two of my doctoral peers, which was unprecedented in my school.
 
-Yet it was still heartbreaking, and I was crashed. The fact that I initially got a few As in the beginning of the course and that my mode grade was A+ only made I feel worse. I wanted his validation so badly, and I didn't get any of it after going well above and beyond my usual efforts.
+It was still heartbreaking, and I was crashed. The fact that I initially got a few As in the beginning of the course and that my mode grade was A+ only made I feel worse. I wanted his validation so badly, and I didn't get any of it after going well above and beyond my usual efforts.
 
 For the first time in my life, I began to seriously doubt whether I was a qualified researcher (despite getting countless counter-examples elsewhere). And I couldn't clear that doubt long after the episode. It felt eternally painful. 
 
