@@ -36,7 +36,7 @@ I don't have an answer now.
 
 But Joe, you were not wrong. 
 
-I have simply changed and outgrown your verdict.
+I am simply no longer the researcher you knew.
 
 
 
