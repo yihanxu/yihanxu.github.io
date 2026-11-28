@@ -30,7 +30,7 @@ For the first time in my life, I began to seriously doubt whether I was a qualif
 
 And I didn't stay in academia right after PhD, which felt like I'd forever lose the opportunity to prove him wrong -- that I'm perfectly capable of forming intriguing research hypotheses and making theoretical contributions, and publish in journals he might eventually come across.
 
-Yet somehow, when I learnt another of my first-authored paper was accepted for publication, I somehow felt vindicated. That I've eventually become a researcher that Joe might be proud of, if he ever reads my current writing and sees how I build coherent arguments.
+Yet somehow, I crossed paths with academia again. And when I learnt another of my first-authored paper was accepted for publication, I felt vindicated. That I've eventually become a researcher that Joe might be proud of, if he ever reads my current writing and sees how I build coherent arguments.
 
 With that vindication, I suddenly feel unsure if my love for research is intrinsic, or a revenge in disguise? Or a little bit of both?
 
